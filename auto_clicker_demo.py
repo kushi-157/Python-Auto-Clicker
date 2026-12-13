@@ -1,11 +1,11 @@
 import time
 import threading
 
-from pynput.mouse import Button, Controller
-from pynput.keyboard import Listener, KeyCode
+from pynput.mouse import Button,Controller
+from pynput.keyboard import Listener,KeyCode
 
 # Config variables
-d = 0.001             # Delay between clicks
+d = 0.01             # Delay between clicks
 btn = Button.left     # Mouse button to click
 
 # Hotkeys
