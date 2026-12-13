@@ -1,20 +1,27 @@
-# Python Auto Clicker
+# Python Auto Clicker – Concept Project
 
 ## Project Overview
-Python Auto Clicker is a Python project that explores mouse automation concepts.
+This project explores the basic concepts of mouse automation using Python. It is developed as a learning project to understand how Python libraries can interact with mouse and keyboard events.
 
 ## Technologies Used
 - Python 3.11.1
 - Python programming
-- pynput library (reference)
+- pynput library (used as a reference)
+
+## Key Concepts
+- Python threading
+- Mouse and keyboard event handling
+- Time-based execution
+- Python library integration
 
 ## Learning Objectives
-- Understanding Python automation concepts.
-- Learning about mouse and keyboard event handling.
-- Exploring Python libraries.
+- Understand Python automation concepts.
+- Explore event handling in Python.
+- Learn about multithreading.
+- Improve practical Python programming skills.
 
 ## Author
-Pathan Kushi
+**Pathan Kushi**
 
 ## Programming Language
 Python
